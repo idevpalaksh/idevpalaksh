@@ -39,6 +39,12 @@ An interactive static showcase exploring a collection of AI agents, their capabi
 
 [Explore the repository →](https://github.com/idevpalaksh/Agentic-Services)
 
+### ImageCompressor — Browser Image Optimizer
+
+Client-side image compressor, converter, resizer, and cropper built with Astro, React, TypeScript, Tailwind CSS v4, and JSZip.
+
+[Explore the repository →](https://github.com/idevpalaksh/ImageCompressor)
+
 ## Tech Stack
 
 | Category | Technologies |

@@ -33,6 +33,12 @@ A public repository documenting my journey of learning Python programming from s
 
 [Explore the repository →](https://github.com/idevpalaksh/Python-learning-journey)
 
+### Agentic Services — Taskfolk Agent Street
+
+An interactive static showcase exploring a collection of AI agents, their capabilities, and sample outputs.
+
+[Explore the repository →](https://github.com/idevpalaksh/Agentic-Services)
+
 ## Tech Stack
 
 | Category | Technologies |

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 195" width="420" height="195" role="img" aria-label="Most Used Languages for idevpalaksh">
+  <defs>
+    <clipPath id="barClip_light">
+      <rect x="24" y="58" width="372" height="10" rx="5" />
+    </clipPath>
+  </defs>
+  <style>
+    .title { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 16px; font-weight: 700; }
+    .sub { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10px; }
+    .lang { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 12.5px; font-weight: 600; }
+    .pct { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; }
+  </style>
+
+  <rect x="0.75" y="0.75" width="418.5" height="193.5" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2" />
+
+  <text class="title" x="24" y="36" fill="#0D9488">Most Used Languages</text>
+  <text class="sub" x="396" y="35" text-anchor="end" fill="#475569">4 PUBLIC REPOS</text>
+
+  <rect x="24" y="58" width="372" height="10" rx="5" fill="#E2E8F0" />
+  <g clip-path="url(#barClip_light)">
+    <rect x="24.0" y="58" width="316.4" height="10" fill="#0D9488" />
+    <rect x="340.4" y="58" width="23.3" height="10" fill="#7C3AED" />
+    <rect x="363.8" y="58" width="20.4" height="10" fill="#EA580C" />
+    <rect x="384.1" y="58" width="8.4" height="10" fill="#0284C7" />
+    <rect x="392.5" y="58" width="3.2" height="10" fill="#64748B" />
+    <rect x="395.8" y="58" width="0.2" height="10" fill="#94A3B8" />
+  </g>
+
+  <g transform="translate(24, 96)">
+    <circle cx="5" cy="0" r="4" fill="#0D9488" />
+    <text class="lang" x="16" y="4" fill="#0F172A">TypeScript</text>
+    <text class="pct" x="176" y="4" text-anchor="end" fill="#475569">85.1%</text>
+  </g>
+  <g transform="translate(218, 96)">
+    <circle cx="5" cy="0" r="4" fill="#7C3AED" />
+    <text class="lang" x="16" y="4" fill="#0F172A">Astro</text>
+    <text class="pct" x="176" y="4" text-anchor="end" fill="#475569">6.3%</text>
+  </g>
+  <g transform="translate(24, 122)">
+    <circle cx="5" cy="0" r="4" fill="#EA580C" />
+    <text class="lang" x="16" y="4" fill="#0F172A">HTML</text>
+    <text class="pct" x="176" y="4" text-anchor="end" fill="#475569">5.5%</text>
+  </g>
+  <g transform="translate(218, 122)">
+    <circle cx="5" cy="0" r="4" fill="#0284C7" />
+    <text class="lang" x="16" y="4" fill="#0F172A">CSS</text>
+    <text class="pct" x="176" y="4" text-anchor="end" fill="#475569">2.3%</text>
+  </g>
+  <g transform="translate(24, 148)">
+    <circle cx="5" cy="0" r="4" fill="#64748B" />
+    <text class="lang" x="16" y="4" fill="#0F172A">Python</text>
+    <text class="pct" x="176" y="4" text-anchor="end" fill="#475569">0.9%</text>
+  </g>
+  <g transform="translate(218, 148)">
+    <circle cx="5" cy="0" r="4" fill="#94A3B8" />
+    <text class="lang" x="16" y="4" fill="#0F172A">JavaScript</text>
+    <text class="pct" x="176" y="4" text-anchor="end" fill="#475569">&lt;0.1%</text>
+  </g>
+
+  <line x1="24" y1="168" x2="396" y2="168" stroke="#CBD5E1" stroke-width="0.8" />
+  <text class="sub" x="24" y="183" fill="#475569">@idevpalaksh · GitHub REST API</text>
+  <text class="sub" x="396" y="183" text-anchor="end" fill="#475569">BY BYTE COUNT</text>
+</svg>

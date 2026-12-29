@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 195" width="420" height="195" role="img" aria-label="GitHub Stats for idevpalaksh">
+  <style>
+    .title { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 16px; font-weight: 700; }
+    .sub { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10px; }
+    .val { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 20px; font-weight: 700; }
+    .valSm { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 17px; font-weight: 700; }
+    .lbl { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 9px; letter-spacing: 0.4px; }
+  </style>
+
+  <rect x="0.75" y="0.75" width="418.5" height="193.5" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2" />
+
+  <text class="title" x="24" y="36" fill="#0D9488">GitHub Snapshot</text>
+  <text class="sub" x="396" y="35" text-anchor="end" fill="#475569">PUBLIC TELEMETRY</text>
+
+  <g transform="translate(24, 58)">
+    <rect x="0" y="0" width="104" height="48" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <rect x="0" y="0" width="3" height="48" rx="1.5" fill="#0D9488" />
+    <text class="val" x="14" y="27" fill="#0F172A">5</text>
+    <text class="lbl" x="14" y="40" fill="#475569">PUBLIC REPOS</text>
+  </g>
+  <g transform="translate(158, 58)">
+    <rect x="0" y="0" width="104" height="48" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <rect x="0" y="0" width="3" height="48" rx="1.5" fill="#7C3AED" />
+    <text class="val" x="14" y="27" fill="#0F172A">1</text>
+    <text class="lbl" x="14" y="40" fill="#475569">FOLLOWERS</text>
+  </g>
+  <g transform="translate(292, 58)">
+    <rect x="0" y="0" width="104" height="48" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <rect x="0" y="0" width="3" height="48" rx="1.5" fill="#EA580C" />
+    <text class="val" x="14" y="27" fill="#0F172A">1</text>
+    <text class="lbl" x="14" y="40" fill="#475569">FOLLOWING</text>
+  </g>
+  <g transform="translate(24, 116)">
+    <rect x="0" y="0" width="172" height="42" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <circle cx="15" cy="21" r="3.5" fill="#0D9488" />
+    <text class="lbl" x="27" y="25" fill="#475569">STARS RECEIVED</text>
+    <text class="valSm" x="158" y="26" text-anchor="end" fill="#0F172A">0</text>
+  </g>
+  <g transform="translate(224, 116)">
+    <rect x="0" y="0" width="172" height="42" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <circle cx="15" cy="21" r="3.5" fill="#7C3AED" />
+    <text class="lbl" x="27" y="25" fill="#475569">TOTAL FORKS</text>
+    <text class="valSm" x="158" y="26" text-anchor="end" fill="#0F172A">0</text>
+  </g>
+
+  <line x1="24" y1="168" x2="396" y2="168" stroke="#CBD5E1" stroke-width="0.8" />
+  <text class="sub" x="24" y="183" fill="#475569">@idevpalaksh · GitHub REST API</text>
+  <text class="sub" x="396" y="183" text-anchor="end" fill="#475569">VERIFIED PUBLIC</text>
+</svg>

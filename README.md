@@ -162,14 +162,14 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=idevpalaksh&show_icons=true&bg_color=0B0E14&border_color=253042&title_color=2DD4BF&icon_color=A78BFA&text_color=F1F5F9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=idevpalaksh&show_icons=true&bg_color=F8FAFC&border_color=CBD5E1&title_color=0D9488&icon_color=7C3AED&text_color=0F172A" />
-    <img src="https://github-readme-stats.vercel.app/api?username=idevpalaksh&show_icons=true&bg_color=0B0E14&border_color=253042&title_color=2DD4BF&icon_color=A78BFA&text_color=F1F5F9" width="49%" alt="GitHub stats for idevpalaksh" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-stats-light.svg" />
+    <img src="./assets/github-stats-dark.svg" width="49%" alt="GitHub stats for idevpalaksh" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=idevpalaksh&layout=compact&bg_color=0B0E14&border_color=253042&title_color=2DD4BF&text_color=F1F5F9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=idevpalaksh&layout=compact&bg_color=F8FAFC&border_color=CBD5E1&title_color=0D9488&text_color=0F172A" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=idevpalaksh&layout=compact&bg_color=0B0E14&border_color=253042&title_color=2DD4BF&text_color=F1F5F9" width="49%" alt="Top languages for idevpalaksh" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/top-langs-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/top-langs-light.svg" />
+    <img src="./assets/top-langs-dark.svg" width="49%" alt="Top languages for idevpalaksh" />
   </picture>
 </p>
 

@@ -31,7 +31,7 @@ A local-first AI assistant exploring conversational intelligence, memory, reason
 
 A public repository documenting my journey of learning Python programming from scratch.
 
-Repository coming soon.
+[Explore the repository →](https://github.com/idevpalaksh/Python-learning-journey)
 
 ## Tech Stack
 

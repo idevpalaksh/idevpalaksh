@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 168" width="900" height="168" role="img" aria-label="Python Learning Journey Pixel Quest Map">
+  <style>
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+  </style>
+  <rect x="1" y="1" width="898" height="166" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2" />
+  <text class="mono" x="24" y="28" fill="#0D9488" font-size="11" font-weight="700">QUEST_MAP // PYTHON-LEARNING-JOURNEY</text>
+  <text class="mono" x="752" y="28" fill="#EA580C" font-size="10.5" font-weight="700">STATUS: IN PROGRESS</text>
+
+  <!-- Winding Quest Path -->
+  <path id="questPath" d="M 110 108 Q 220 50 330 74 T 560 112 T 785 78" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-dasharray="6 6" />
+  <path d="M 110 108 Q 220 50 330 74 T 560 112 T 785 78" fill="none" stroke="#0D9488" stroke-width="1.5" opacity="0.45" />
+
+  <!-- Animated Traveler Pixel -->
+  <rect x="-5" y="-5" width="10" height="10" fill="#EA580C" shape-rendering="crispEdges">
+    <animateMotion dur="5.5s" repeatCount="indefinite" path="M 110 108 Q 220 50 330 74 T 560 112 T 785 78" />
+  </rect>
+
+  
+  <g transform="translate(110, 108)">
+    <rect x="-10" y="-10" width="20" height="20" rx="4" fill="#FFFFFF" stroke="#0D9488" stroke-width="2" />
+    <rect x="-4" y="-4" width="8" height="8" fill="#0D9488" />
+    <text class="mono" x="-44" y="28" fill="#0F172A" font-size="10.5" font-weight="600">01.BASICS</text>
+  </g>
+  
+  <g transform="translate(330, 74)">
+    <rect x="-10" y="-10" width="20" height="20" rx="4" fill="#FFFFFF" stroke="#0D9488" stroke-width="2" />
+    <rect x="-4" y="-4" width="8" height="8" fill="#0D9488" />
+    <text class="mono" x="-44" y="28" fill="#0F172A" font-size="10.5" font-weight="600">02.CONTROL_FLOW</text>
+  </g>
+  
+  <g transform="translate(560, 112)">
+    <rect x="-10" y="-10" width="20" height="20" rx="4" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2" />
+    <rect x="-4" y="-4" width="8" height="8" fill="#7C3AED" />
+    <text class="mono" x="-44" y="28" fill="#0F172A" font-size="10.5" font-weight="600">03.DATA_STRUCTS</text>
+  </g>
+  
+  <g transform="translate(785, 78)">
+    <rect x="-10" y="-10" width="20" height="20" rx="4" fill="#FFFFFF" stroke="#EA580C" stroke-width="2" />
+    <rect x="-4" y="-4" width="8" height="8" fill="#EA580C" />
+    <text class="mono" x="-44" y="28" fill="#0F172A" font-size="10.5" font-weight="600">04.FUNCTIONS</text>
+  </g>
+</svg>

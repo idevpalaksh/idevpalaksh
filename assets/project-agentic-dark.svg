@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 240" width="440" height="240" role="img" aria-label="Agentic Services AI Constellation">
+  <style>
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes pulseNode { 0%, 100% { r: 5; opacity: 0.9; } 50% { r: 7; opacity: 1; } }
+    .ring { animation: spin 28s linear infinite; transform-origin: 220px 118px; }
+  </style>
+  <rect x="1" y="1" width="438" height="238" rx="14" fill="#0B0E14" stroke="#253042" stroke-width="1.2" />
+  <text class="mono" x="18" y="24" fill="#2DD4BF" font-size="10.5" font-weight="700">CONSTELLATION // 10 STATIC AGENTS</text>
+  <text class="mono" x="342" y="24" fill="#64748B" font-size="10">SHOWCASE</text>
+
+  <g class="ring">
+    <circle cx="220" cy="118" r="88" fill="none" stroke="#243044" stroke-width="1" stroke-dasharray="4 7" />
+    <circle cx="308" cy="118" r="3" fill="#FB923C" />
+  </g>
+
+  <line x1="220" y1="118" x2="220" y2="42" stroke="#253042" stroke-width="1" />
+  <line x1="220" y1="118" x2="295" y2="58" stroke="#253042" stroke-width="1" />
+  <line x1="220" y1="118" x2="345" y2="112" stroke="#253042" stroke-width="1" />
+  <line x1="220" y1="118" x2="322" y2="174" stroke="#253042" stroke-width="1" />
+  <line x1="220" y1="118" x2="255" y2="198" stroke="#253042" stroke-width="1" />
+  <line x1="220" y1="118" x2="185" y2="198" stroke="#253042" stroke-width="1" />
+  <line x1="220" y1="118" x2="118" y2="174" stroke="#253042" stroke-width="1" />
+  <line x1="220" y1="118" x2="95" y2="112" stroke="#253042" stroke-width="1" />
+  <line x1="220" y1="118" x2="145" y2="58" stroke="#253042" stroke-width="1" />
+  <line x1="220" y1="42" x2="295" y2="58" stroke="#253042" stroke-width="1" />
+  <line x1="295" y1="58" x2="345" y2="112" stroke="#253042" stroke-width="1" />
+  <line x1="345" y1="112" x2="322" y2="174" stroke="#253042" stroke-width="1" />
+  <line x1="322" y1="174" x2="255" y2="198" stroke="#253042" stroke-width="1" />
+  <line x1="255" y1="198" x2="185" y2="198" stroke="#253042" stroke-width="1" />
+  <line x1="185" y1="198" x2="118" y2="174" stroke="#253042" stroke-width="1" />
+  <line x1="118" y1="174" x2="95" y2="112" stroke="#253042" stroke-width="1" />
+  <line x1="95" y1="112" x2="145" y2="58" stroke="#253042" stroke-width="1" />
+  <line x1="145" y1="58" x2="220" y2="42" stroke="#253042" stroke-width="1" />
+
+  <!-- Animated signal packets along spokes -->
+  <circle r="2.5" fill="#2DD4BF">
+    <animateMotion dur="2.6s" repeatCount="indefinite" path="M 220 118 L 295 58 L 345 112 L 220 118" />
+  </circle>
+  <circle r="2.5" fill="#A78BFA">
+    <animateMotion dur="3.1s" repeatCount="indefinite" path="M 220 118 L 118 174 L 95 112 L 220 118" />
+  </circle>
+
+  <circle cx="220" cy="42" r="6" fill="#161D2B" stroke="#2DD4BF" stroke-width="2" />
+  <circle cx="295" cy="58" r="6" fill="#161D2B" stroke="#A78BFA" stroke-width="2" />
+  <circle cx="345" cy="112" r="6" fill="#161D2B" stroke="#FB923C" stroke-width="2" />
+  <circle cx="322" cy="174" r="6" fill="#161D2B" stroke="#2DD4BF" stroke-width="2" />
+  <circle cx="255" cy="198" r="6" fill="#161D2B" stroke="#A78BFA" stroke-width="2" />
+  <circle cx="185" cy="198" r="6" fill="#161D2B" stroke="#FB923C" stroke-width="2" />
+  <circle cx="118" cy="174" r="6" fill="#161D2B" stroke="#2DD4BF" stroke-width="2" />
+  <circle cx="95" cy="112" r="6" fill="#161D2B" stroke="#A78BFA" stroke-width="2" />
+  <circle cx="145" cy="58" r="6" fill="#161D2B" stroke="#FB923C" stroke-width="2" />
+
+  <!-- Central 10th Hub -->
+  <circle cx="220" cy="118" r="14" fill="#161D2B" stroke="#2DD4BF" stroke-width="2">
+    <animate attributeName="stroke-opacity" values="1;0.45;1" dur="2.4s" repeatCount="indefinite" />
+  </circle>
+  <text class="mono" x="213" y="122" fill="#F1F5F9" font-size="10" font-weight="700">10</text>
+
+  <text class="mono" x="18" y="224" fill="#64748B" font-size="10">STATIC FRONTEND · NO LIVE BACKEND</text>
+</svg>

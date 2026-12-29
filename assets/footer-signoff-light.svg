@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 110" width="900" height="110" role="img" aria-label="PALAKSH.EXE End of Transmission">
+  <style>
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    @keyframes bob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    .bot { animation: bob 2.8s ease-in-out infinite; }
+    .cur { fill: #0D9488; animation: blink 1s steps(1) infinite; }
+  </style>
+  <rect x="1" y="1" width="898" height="108" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2" />
+
+  <!-- Mini BIT-BOT waving -->
+  <g class="bot" transform="translate(36, 28) scale(3.8)" shape-rendering="crispEdges">
+    <rect x="6" y="0" width="2" height="1" fill="#EA580C" />
+    <rect x="6" y="1" width="2" height="1" fill="#64748B" />
+    <rect x="2" y="2" width="10" height="8" fill="#1E293B" />
+    <rect x="3" y="3" width="8" height="6" fill="#0F172A" />
+    <rect x="4" y="5" width="2" height="2" fill="#2DD4BF" />
+    <rect x="8" y="5" width="2" height="2" fill="#2DD4BF" />
+    <rect x="5" y="8" width="4" height="1" fill="#A78BFA" />
+    <rect x="12" y="3" width="1" height="3" fill="#0D9488">
+      <animate attributeName="y" values="3;2;3" dur="0.9s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  <text class="mono" x="116" y="48" fill="#0D9488" font-size="12" font-weight="700">EOF // PALAKSH.EXE</text>
+  <text class="mono" x="116" y="72" fill="#475569" font-size="11.5">Thanks for exploring this small digital world. Keep building &amp; experimenting.</text>
+  <rect class="cur" x="678" y="61" width="7" height="12" rx="1" />
+
+  <!-- Mini equalizer -->
+  <g transform="translate(806, 42)">
+    <rect x="0" y="6" width="4" height="14" rx="1.5" fill="#0D9488"><animate attributeName="height" values="6;20;8;16;6" dur="1.4s" repeatCount="indefinite" /><animate attributeName="y" values="16;2;14;6;16" dur="1.4s" repeatCount="indefinite" /></rect>
+    <rect x="10" y="4" width="4" height="16" rx="1.5" fill="#7C3AED"><animate attributeName="height" values="16;6;20;10;16" dur="1.2s" repeatCount="indefinite" /><animate attributeName="y" values="6;16;2;12;6" dur="1.2s" repeatCount="indefinite" /></rect>
+    <rect x="20" y="6" width="4" height="14" rx="1.5" fill="#0D9488"><animate attributeName="height" values="8;18;6;20;8" dur="1.6s" repeatCount="indefinite" /><animate attributeName="y" values="14;4;16;2;14" dur="1.6s" repeatCount="indefinite" /></rect>
+    <rect x="30" y="5" width="4" height="15" rx="1.5" fill="#EA580C"><animate attributeName="height" values="18;8;14;6;18" dur="1.3s" repeatCount="indefinite" /><animate attributeName="y" values="4;14;8;16;4" dur="1.3s" repeatCount="indefinite" /></rect>
+  </g>
+</svg>

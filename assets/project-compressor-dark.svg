@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 240" width="440" height="240" role="img" aria-label="ImageCompressor Processing Workstation">
+  <style>
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    @keyframes beam { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(46px); } }
+    .scanBeam { animation: beam 2.4s ease-in-out infinite; }
+  </style>
+  <rect x="1" y="1" width="438" height="238" rx="14" fill="#0B0E14" stroke="#253042" stroke-width="1.2" />
+  <text class="mono" x="18" y="24" fill="#A78BFA" font-size="10.5" font-weight="700">PIPELINE // CLIENT-SIDE ENGINE</text>
+  <text class="mono" x="352" y="24" fill="#64748B" font-size="10">LOCAL</text>
+
+  <!-- Input RAW Frame -->
+  <rect x="28" y="58" width="102" height="92" rx="8" fill="#161D2B" stroke="#253042" stroke-width="1.4" />
+  <path d="M 40 132 L 64 100 L 84 120 L 100 94 L 118 132 Z" fill="#A78BFA" opacity="0.55" />
+  <circle cx="56" cy="82" r="7" fill="#FB923C" opacity="0.8" />
+  <text class="mono" x="48" y="168" fill="#64748B" font-size="10">RAW_IMG</text>
+
+  <!-- Compression Chamber -->
+  <rect x="172" y="52" width="68" height="104" rx="8" fill="#111722" stroke="#2DD4BF" stroke-width="1.2" stroke-dasharray="4 3" />
+  <line class="scanBeam" x1="182" y1="58" x2="182" y2="150" stroke="#2DD4BF" stroke-width="2" />
+  <text class="mono" x="184" y="170" fill="#2DD4BF" font-size="10">COMPRESS</text>
+
+  <!-- Moving pipeline particles -->
+  <circle cy="104" r="3" fill="#2DD4BF">
+    <animate attributeName="cx" values="132;170;242;290" dur="2.2s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0;1;1;0" dur="2.2s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Output Optimized Frame + ZIP -->
+  <rect x="292" y="72" width="64" height="58" rx="6" fill="#161D2B" stroke="#2DD4BF" stroke-width="1.5" />
+  <path d="M 300 118 L 315 98 L 328 112 L 338 96 L 348 118 Z" fill="#2DD4BF" opacity="0.65" />
+  <text class="mono" x="296" y="148" fill="#F1F5F9" font-size="10" font-weight="700">OPT.WEBP</text>
+
+  <!-- Batch ZIP badge -->
+  <rect x="370" y="78" width="46" height="46" rx="6" fill="#161D2B" stroke="#FB923C" stroke-width="1.2" />
+  <text class="mono" x="379" y="105" fill="#FB923C" font-size="11" font-weight="700">.ZIP</text>
+
+  <!-- Animated Compression Meter -->
+  <text class="mono" x="28" y="202" fill="#94A3B8" font-size="10">SIZE REDUCTION</text>
+  <rect x="132" y="193" width="240" height="8" rx="4" fill="#161D2B" stroke="#253042" stroke-width="1" />
+  <rect x="132" y="193" width="240" height="8" rx="4" fill="#2DD4BF">
+    <animate attributeName="width" values="240;76;76;240" dur="4s" repeatCount="indefinite" />
+  </rect>
+  <text class="mono" x="382" y="201" fill="#2DD4BF" font-size="10" font-weight="700">BATCH</text>
+</svg>

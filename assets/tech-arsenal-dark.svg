@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="900" height="250" role="img" aria-label="Tech Arsenal Verified Skills and Project Technologies">
+  <style>
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .sans { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; }
+  </style>
+
+  <!-- Asymmetric Left: Verified Personal Skills -->
+  <path d="M 16 14 L 410 14 L 430 34 L 430 236 L 16 236 Z" fill="#0B0E14" stroke="#253042" stroke-width="1.2" />
+  <rect x="16" y="14" width="4" height="222" fill="#2DD4BF" />
+  <text class="mono" x="34" y="38" fill="#2DD4BF" font-size="11" font-weight="700">01 // VERIFIED PERSONAL SKILLS</text>
+  <text class="sans" x="34" y="54" fill="#64748B" font-size="11">Core foundations practiced directly</text>
+
+  
+  <circle cx="42" cy="81" r="4" fill="#2DD4BF" />
+  <text class="sans" x="56" y="85" fill="#F1F5F9" font-size="12.5" font-weight="600">Python (basics)</text>
+  <rect x="210" y="77" width="180" height="7" rx="3.5" fill="#161D2B" stroke="#253042" stroke-width="0.8" />
+  <rect x="210" y="77" width="140" height="7" rx="3.5" fill="#2DD4BF" opacity="0.88" />
+  <circle cx="42" cy="112" r="4" fill="#2DD4BF" />
+  <text class="sans" x="56" y="116" fill="#F1F5F9" font-size="12.5" font-weight="600">SQL / MySQL</text>
+  <rect x="210" y="108" width="180" height="7" rx="3.5" fill="#161D2B" stroke="#253042" stroke-width="0.8" />
+  <rect x="210" y="108" width="133" height="7" rx="3.5" fill="#2DD4BF" opacity="0.88" />
+  <circle cx="42" cy="143" r="4" fill="#2DD4BF" />
+  <text class="sans" x="56" y="147" fill="#F1F5F9" font-size="12.5" font-weight="600">Git / GitHub</text>
+  <rect x="210" y="139" width="180" height="7" rx="3.5" fill="#161D2B" stroke="#253042" stroke-width="0.8" />
+  <rect x="210" y="139" width="144" height="7" rx="3.5" fill="#2DD4BF" opacity="0.88" />
+  <circle cx="42" cy="174" r="4" fill="#94A3B8" />
+  <text class="sans" x="56" y="178" fill="#F1F5F9" font-size="12.5" font-weight="600">Excel</text>
+  <rect x="210" y="170" width="180" height="7" rx="3.5" fill="#161D2B" stroke="#253042" stroke-width="0.8" />
+  <rect x="210" y="170" width="130" height="7" rx="3.5" fill="#94A3B8" opacity="0.88" />
+  <circle cx="42" cy="205" r="4" fill="#94A3B8" />
+  <text class="sans" x="56" y="209" fill="#F1F5F9" font-size="12.5" font-weight="600">PowerPoint</text>
+  <rect x="210" y="201" width="180" height="7" rx="3.5" fill="#161D2B" stroke="#253042" stroke-width="0.8" />
+  <rect x="210" y="201" width="130" height="7" rx="3.5" fill="#94A3B8" opacity="0.88" />
+
+  <!-- Asymmetric Right (Offset): Project Ecosystem -->
+  <path d="M 462 32 L 884 32 L 884 222 L 482 222 L 462 202 Z" fill="#111722" stroke="#253042" stroke-width="1.2" />
+  <circle cx="478" cy="54" r="4" fill="#A78BFA">
+    <animate attributeName="opacity" values="1;0.4;1" dur="2.2s" repeatCount="indefinite" />
+  </circle>
+  <text class="mono" x="492" y="58" fill="#A78BFA" font-size="11" font-weight="700">02 // PROJECT ECOSYSTEM</text>
+  <text class="sans" x="492" y="75" fill="#64748B" font-size="11">Technologies used across public repositories</text>
+
+  <!-- Circuit rails -->
+  <line x1="492" y1="114" x2="848" y2="114" stroke="#253042" stroke-width="1.2" stroke-dasharray="4 4" />
+  <line x1="492" y1="168" x2="848" y2="168" stroke="#253042" stroke-width="1.2" stroke-dasharray="4 4" />
+
+  
+  <rect x="492" y="98" width="84" height="32" rx="16" fill="#161D2B" stroke="#A78BFA" stroke-width="1" />
+  <text class="mono" x="534" y="118" text-anchor="middle" fill="#F1F5F9" font-size="10.5">Astro</text>
+  <rect x="586" y="98" width="84" height="32" rx="16" fill="#161D2B" stroke="#A78BFA" stroke-width="1" />
+  <text class="mono" x="628" y="118" text-anchor="middle" fill="#F1F5F9" font-size="10.5">React</text>
+  <rect x="680" y="98" width="84" height="32" rx="16" fill="#161D2B" stroke="#A78BFA" stroke-width="1" />
+  <text class="mono" x="722" y="118" text-anchor="middle" fill="#F1F5F9" font-size="10.5">TypeScript</text>
+  <rect x="774" y="98" width="84" height="32" rx="16" fill="#161D2B" stroke="#A78BFA" stroke-width="1" />
+  <text class="mono" x="816" y="118" text-anchor="middle" fill="#F1F5F9" font-size="10.5">Tailwind CSS</text>
+
+  
+  <rect x="516" y="152" width="98" height="32" rx="16" fill="#161D2B" stroke="#253042" stroke-width="1" />
+  <text class="mono" x="565" y="172" text-anchor="middle" fill="#94A3B8" font-size="10.5">JSZip</text>
+  <rect x="630" y="152" width="98" height="32" rx="16" fill="#161D2B" stroke="#253042" stroke-width="1" />
+  <text class="mono" x="679" y="172" text-anchor="middle" fill="#94A3B8" font-size="10.5">Vitest</text>
+  <rect x="744" y="152" width="98" height="32" rx="16" fill="#161D2B" stroke="#253042" stroke-width="1" />
+  <text class="mono" x="793" y="172" text-anchor="middle" fill="#94A3B8" font-size="10.5">HTML5 / CSS3</text>
+</svg>

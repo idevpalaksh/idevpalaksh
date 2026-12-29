@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 176" width="900" height="176" role="img" aria-label="About Palaksh Personal Transmission">
+  <style>
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    @keyframes scan { 0%, 100% { transform: translateY(0px); opacity: 0.25; } 50% { transform: translateY(115px); opacity: 0.75; } }
+    .scanner { animation: scan 4.2s ease-in-out infinite; }
+  </style>
+
+  <path d="M 18 16 L 882 16 L 882 160 L 58 160 L 18 124 Z" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2" />
+  <rect x="18" y="16" width="4" height="108" fill="#0D9488" />
+  <line x1="22" y1="46" x2="882" y2="46" stroke="#CBD5E1" stroke-width="0.9" />
+
+  <text class="mono" x="40" y="36" fill="#0D9488" font-size="11" font-weight="700">// PERSONAL_TRANSMISSION.LOG</text>
+  <text class="mono" x="724" y="36" fill="#64748B" font-size="10.5">CH_01 · VERIFIED</text>
+
+  <g transform="translate(46, 76)">
+    <rect x="0" y="12" width="4" height="24" rx="2" fill="#0D9488"><animate attributeName="height" values="10;38;14;30;10" dur="1.8s" repeatCount="indefinite" /><animate attributeName="y" values="20;6;18;10;20" dur="1.8s" repeatCount="indefinite" /></rect>
+    <rect x="10" y="6" width="4" height="36" rx="2" fill="#7C3AED"><animate attributeName="height" values="32;12;40;16;32" dur="1.5s" repeatCount="indefinite" /><animate attributeName="y" values="9;19;5;17;9" dur="1.5s" repeatCount="indefinite" /></rect>
+    <rect x="20" y="10" width="4" height="28" rx="2" fill="#0D9488"><animate attributeName="height" values="14;36;10;28;14" dur="2.1s" repeatCount="indefinite" /><animate attributeName="y" values="18;7;20;11;18" dur="2.1s" repeatCount="indefinite" /></rect>
+    <rect x="30" y="14" width="4" height="20" rx="2" fill="#EA580C"><animate attributeName="height" values="24;8;30;12;24" dur="1.6s" repeatCount="indefinite" /><animate attributeName="y" values="13;21;10;19;13" dur="1.6s" repeatCount="indefinite" /></rect>
+  </g>
+
+  <text class="mono" x="112" y="75" fill="#64748B" font-size="12">01 &gt; <tspan fill="#0F172A">Exploring software development — learning by building practical things.</tspan></text>
+  <text class="mono" x="112" y="102" fill="#64748B" font-size="12">02 &gt; <tspan fill="#0D9488" font-weight="600">Python basics</tspan> <tspan fill="#64748B">&amp;</tspan> <tspan fill="#7C3AED" font-weight="600">SQL / MySQL</tspan> <tspan fill="#0F172A">for logic, queries, and data foundations.</tspan></text>
+  <text class="mono" x="112" y="129" fill="#64748B" font-size="12">03 &gt; <tspan fill="#0F172A">Experimenting with browser tools, interfaces, and creative web playgrounds.</tspan></text>
+
+  <line class="scanner" x1="26" y1="24" x2="876" y2="24" stroke="#0D9488" stroke-width="0.6" opacity="0.35" />
+</svg>
